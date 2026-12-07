@@ -25,7 +25,7 @@ void setup() {
 }
 void draw() {
   drawGradientBox();  // draw the red gradient FIRST so lines and numbers sit on top
-  fill(200); // temp change fill to grey for the grid
+  fill(220); // temp change fill to grey for the grid
   square(getPosition(0), getPosition(0), getPosition(10));
   drawShipCounts();
   fill(0);  // restore fill to black
